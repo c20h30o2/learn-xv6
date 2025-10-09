@@ -200,6 +200,8 @@ UPROGS=\
 	$U/_find\
 	$U/_xargs\
 	$U/_sleep01\
+	$U/_pingpong01\
+	$U/_prime01\
 
 ifeq ($(LAB),syscall)
 UPROGS += \
